@@ -1,5 +1,5 @@
 {
-  "name": "polling-units",
+  "name": "nigerian-states-lgas-and-polling-units",
   "version": "1.0.0",
   "description": "Nigeria political location data — States, LGAs, Wards and Polling Units.",
   "main": "src/index.js",
