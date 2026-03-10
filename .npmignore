@@ -1,0 +1,11 @@
+
+tests/
+*.test.js
+*.log
+.env
+.env.*
+.DS_Store
+.git
+.gitignore
+coverage/
+node_modules/

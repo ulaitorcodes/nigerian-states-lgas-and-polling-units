@@ -1,0 +1,16 @@
+{
+  "name": "polling-units",
+  "version": "1.0.0",
+  "description": "Nigeria political location data — States, LGAs, Wards and Polling Units.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src/", "data/"],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "license": "MIT"
+}
